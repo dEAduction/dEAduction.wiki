@@ -45,3 +45,7 @@ defines the buttons list for the logic window. The base list is given by the mac
 Absurde, Contraposée, Par_cas, Choix
 -/
 ```
+
+3. After parsing the exercises_test.lean file, the programm will parse definitions_test.lean, and extract the list for the definitions menu.
+_(Alternatively, this could probably be obtained by a Lean tactic)_
+
