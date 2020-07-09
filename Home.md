@@ -10,7 +10,7 @@ Example. Let's consider the following [test file](https://github.com/dEAduction/
 
 1. The parser also encounters lemmas whose names begin by "exercise.", and add them to the exercises list. For instance the first lemma is as follows:
 ```
-lemma exercice.union_distributive_inter (X : Type) (A B C : set X) : A ∩ (B ∪ C)  = (A ∩ B) ∪ (A ∩ C) := 
+lemma exercise.union_distributive_inter (X : Type) (A B C : set X) : A ∩ (B ∪ C)  = (A ∩ B) ∪ (A ∩ C) := 
 /- dEAduction tags
 Title  
     Intersection d'unions
