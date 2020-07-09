@@ -1,4 +1,30 @@
-# Format of dEAduction annotations in Lean files
+# Python
+## Logging
+The standard `logging` module is used in order to log various information through the software. First, the logging configuration must be set up using the `configure()` function found in [`deaduction.pylib.logger`](https://github.com/dEAduction/dEAduction/tree/master/src/deaduction/pylib/logger) module :
+```python3
+import deaduction.pylib.logger as logger
+# ... #
+if __name__ == "__main__":
+    logger.configure()
+     # ...
+```
+
+This has to be done only once for the program execution.
+
+Next, the `logging` module can be used as usual :
+
+```python
+log  =  logging.getLogger("my logger")
+log.debug("Debug")
+log.info("Info")
+log.warning("Warning")
+log.error("Error")
+log.critical("UNBELIEVABLE breaking error")
+```
+
+
+# Lean
+## Format of dEAduction annotations in Lean files
 
 A course in dEAduction is a list of exercises, together with some customisation of the actions windows (choice of the "logic buttons", list of definitions and theorems that will be accessible from the menu, choice of the definitions and theorems that will appears in the corresponding windows). A given course corresponds to a specific Lean file that contains Lean lemmas and dEAduction decorators in the comment part of the Lean file.
 
