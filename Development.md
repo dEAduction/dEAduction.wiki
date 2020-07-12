@@ -11,7 +11,7 @@ if __name__ == "__main__":
 
 This has to be done only once for the program execution.
 
-Next, the `logging` module can be used as usual :
+Next, the `logging` module can be used as usual ([official tutorial](https://docs.python.org/3/howto/logging.html), [a shorter tutorial](https://www.machinelearningplus.com/python/python-logging-guide/)):
 
 ```python
 log  =  logging.getLogger("my logger")
