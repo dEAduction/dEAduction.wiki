@@ -24,6 +24,14 @@ log.critical("UNBELIEVABLE breaking error")
 
 
 # Lean
+## Lean vocabulary
+At a given time of a proof, we are interested in a _goal_, which consists of
+* a _local context_, which is a list of mathematical objects and mathematical properties (called _hypotheses_),
+* a _target_, which is a property that we want to deduce from the local context.
+(Unfortunately, the term "goal" is often used in place of "target").
+
+On top of this current goal, there are other goals that must be solved to complete the whole proof. The list of all goals is called the _proof state_. Each time a the current goal is attained, it is replaced by the last goal of the proof state. When the proof state is empty, the proof is complete.
+
 ## Format of dEAduction annotations in Lean files
 
 dEAduction must be provided a Lean file that contains a list of exercises (a "course").
