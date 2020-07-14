@@ -37,11 +37,20 @@ On top of this current goal, there are other goals that must be solved to comple
 dEAduction must be provided a Lean file that contains a list of exercises (a "course").
 
 * The document must be structured into namespaces that will determined the sections displayed by dEAduction's menus.
-The section name displayed in the menu is determined as follows. For each declaration of a namespace in the Lean file, the programme will look for the next docstring and parse the following format:
-/-
+The section name displayed in the menu is determined as follows. For each declaration of a namespace in the Lean file, the programme will look for the next docstring as in the following example:
+```
+namespace set_theory -- Course title
+/- dEAduction
 Section
-    <Name of the section to be displayed in dEAduction's menus>
+    Set Theory
 -/
+----------------------------------------------
+namespace unions_and_intersections -- section 1
+/- dEAduction
+Section
+    Unions and intersections
+-/
+```
 If no such dosctring is present then the name will be determined from the Lean namespace by changing "_" into " ".
 
 * The lemmas whose name starts with "definition" will be added to the definitions menu. 
@@ -50,7 +59,19 @@ If no such dosctring is present then the name will be determined from the Lean n
 
 * The lemmas whose name starts with "exercise" will be added to the exercises menu.
 
-When proving an exercise, the statements of the definitions and theorems that are active in the Lean file may be applied by the user. This also holds for the statments of the previous exercises.
+When proving an exercise, the statements of the definitions and theorems that are active in the Lean file may be applied by the user. This also holds for the statements of the previous exercises. The list is provided by Lean; here is an example of the list of all available definitions:
+```
+exercises_test.lean:97:4: information trace output
+set_theory.complements.definition.complement_1
+set_theory.complements.definition.complement
+set_theory.unions_and_intersections.definition.intersection_quelconque
+set_theory.unions_and_intersections.definition.union
+set_theory.unions_and_intersections.definition.union_quelconque
+set_theory.unions_and_intersections.definition.intersection_deux
+set_theory.definition.egalite_ensembles
+set_theory.complements.definition.complement_2
+set_theory.definition.inclusion
+```
 
 * For each exercise the Lean file may contain informations according to the following format:
 
@@ -63,7 +84,7 @@ Description
     L'intersection est distributive par rapport à l'union
     et ça continue sur la ligne suivante
 Tools->Logic
-    STANDARD_LOGIC +Contradiction -Choix
+    $STANDARD_LOGIC +Contradiction -Choix
     +Toto
 Tools->Definitions
     union, intersection_deux
@@ -73,6 +94,13 @@ ExpectedVariables
     X=3, A=1, B=1
 -/
 ```
-
+The "Tools" information are used to decide what is displayed in the tools windows (more are available in the menus, and can be added to the window by the user). The "ExpectedVariables" info is used to determine how to name the new variables that will be created in the course of the proof. in the above example, "$STANDARD_LOGIC" is a macro which is previsouly defined in the file, by setting
+```
+/- dEAduction
+$STANDARD_LOGIC 
+    ∀, ∃, →, ↔, ET, OU, NON, 
+    Absurde, Contraposée, Par_cas, Choix
+-/
+```
 
 
