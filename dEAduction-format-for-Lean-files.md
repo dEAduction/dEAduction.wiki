@@ -39,7 +39,7 @@ PrettyName
 ```
 /- dEAduction
 $CLASSICAL_LOGIC
-   contradiction, cases, contrapose 
+   cases
 -/
 ```
   * List of buttons:
