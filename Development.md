@@ -29,10 +29,10 @@ This class encodes mathematical objects and properties of the goal (context and 
 * `pfpo2`be an instance representing the property H : a ∈ A ∩ (B ∪ C).
  Then:
 
-* `pfpo1.lean_data["name"] = pfpo1.format_as_latex() = pfpo1.format_as_utf8()` is the string "f",
+* `pfpo1.lean_data["name"]`, `pfpo1.format_as_latex()`, `pfpo1.format_as_utf8()` are all equal to the string "f",
 * `pfpo1.math_type.format_as_latex()` is the string "X \to Y", `pfpo1.math_type.format_as_utf8()` is the string "X → Y";
 
-* `pfpo2.lean_data["name"] = pfpo1.format_as_latex() = pfpo1.format_as_utf8()` is the string "H" (which is essentially useless to dEAduction),
+* `pfpo2.lean_data["name"]`, `pfpo1.format_as_latex()`, `pfpo1.format_as_utf8()` all equal the string "H" (which is essentially useless to dEAduction),
 * `pfpo2.math_type.format_as_latex()` is the string "a \in A \cap (B \cup C)", `pfpo1.math_type.format_as_utf8()` is the string "a ∈ A ∩ (B ∪ C)".
 
 Note that ProofStatePO inherits from the class PropObj; for instance `pfpo1.math_type`and `pfpo2.math_type` are instances of PropObj (more precisely of the child class `AnonymousPO`).
