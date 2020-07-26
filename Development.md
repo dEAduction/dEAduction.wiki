@@ -38,14 +38,6 @@ This class encodes mathematical objects and properties of the goal (context and 
 Note that ProofStatePO inherits from the class PropObj; for instance `pfpo1.math_type`and `pfpo2.math_type` are instances of PropObj (more precisely of the child class `AnonymousPO`).
 
 
-
-
-
-
-
-
-
-
 # Lean
 ## Lean vocabulary
 At a given time of a proof, we are interested in a _goal_, which consists of
@@ -54,3 +46,20 @@ At a given time of a proof, we are interested in a _goal_, which consists of
 (Unfortunately, the term "goal" is often used in place of "target").
 
 On top of this current goal, there are other goals that must be solved to complete the whole proof. The list of all goals is called the _proof state_. Each time a the current goal is attained, it is replaced by the last goal of the proof state. When the proof state is empty, the proof is complete.
+
+## Instructions sent to Lean by dEAduction
+
+* when the user select a definition, there are two possibilites. Either the goal (or nothing) has been selected, and then dEAduction sends the instruction
+```
+defi <whole_name_of_definition>
+```
+where `<whole_name_of_definition>` is the name including the namespaces prefix (e.g. set_theory.unions_and_intersections.intersection_two`).
+Or a property of the context has been selected, and then dEAduction sends
+```
+defi <whole_name_of_definition> at <hypothesis_name>
+```
+If several properties at selected at once then dEAduction sends as many instructions.
+
+* when the user selects a theorem: NOT IMPLEMENTED YET.
+
+(to be completed)
