@@ -60,6 +60,8 @@ defi <whole_name_of_definition> at <hypothesis_name>
 ```
 If several properties at selected at once then dEAduction sends as many instructions.
 
+_TODO:_ the tactic `defi`should handle the case of two properties of the context with a single call, and also, if this fails, try to apply the definition to the conjunction of both properties (cf use with the definition of intersection).
+
 * when the user selects a theorem: NOT IMPLEMENTED YET.
 
 (to be completed)
