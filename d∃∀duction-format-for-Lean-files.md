@@ -84,3 +84,4 @@ $CLASSICAL_LOGIC
 
 # Caveat
 * The use of keywords (`namespace`, `lemma exercise.`, etc.) inside a docstring might confuse dEAduction parser.
+* The file must not contain any occurence of the `hypo_analysis` nor `targets_analysis`tactics (DEAduction's display of a goal is based on Lean's answer to these tactics).
