@@ -2,7 +2,7 @@ A d∃∀duction session starts with the choice of a Lean file that contains the
 
 
 # Format description
-The following rules are a mixture of rigid rules and good practice. See *** some examples *** for examples. Note that it is advised to add metadata for a better user experience, but this is not compulsory, so that designing a first draw of a course should not quite fast.
+The following rules are a mixture of rigid rules and good practice. See *** some examples *** for examples. Note that it is advised to add metadata for a better user experience, but this is not compulsory, so that designing a first draw of a course should be quite fast.
 
 ## Namespaces
 * The course is structured according to namespaces. Namespaces must be announced by the `namespace`Lean keywords starting a new line. They can be followed by an annotation giving a pretty name  for the namespace, e.g.:
