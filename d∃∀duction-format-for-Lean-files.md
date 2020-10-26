@@ -25,7 +25,7 @@ Section
 ```
 
 ## Statements
-d∃∀duction distinguish three kinds of statements: **definitions**, **theorems** and **exercises**. They are all introduced by the Lean keyword `lemma`.
+d∃∀duction distinguishes three kinds of statements: **definitions**, **theorems** and **exercises**. They are all introduced by the Lean keyword `lemma`.
 
 * **Definitions** are given in the form of an iff statement, and named using the `definition` namespace, i.e. they must be on a line that starts with `lemma definition.`. They can be given a pretty name as for namespace, e.g.:
 ```
