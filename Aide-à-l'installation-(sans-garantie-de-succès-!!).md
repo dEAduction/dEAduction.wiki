@@ -10,7 +10,7 @@ https://github.com/dEAduction/dEAduction/tree/dev/plug-in-dui
 Le mieux est d'utiliser git pour pouvoir mettre à jour régulièrement.
 
 * Installer les packages Python nécessaires, cf https://github.com/dEAduction/dEAduction/blob/dev/plug-in-dui/requirements.txt
-(Pour info, sous certaines versions de MacOs il y a un problème avec les derni!ère version de Pyside2 ; dans ce cas, le logiciel tourne aussi avec Python3.7, Pyside2 = 5.13.2 et Shiboken2 = 5.13.2).
+(Pour info, sous certaines versions de MacOs il y a un problème avec les dernière version de Pyside2 ; dans ce cas, le logiciel peut tourner avec Python3.7, Pyside2 = 5.13.2 et Shiboken2 = 5.13.2).
 
 * Ensuite, il reste à faire en sorte que Lean trouve les bons fichiers.
 ????
