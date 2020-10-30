@@ -1,0 +1,58 @@
+:warning: **Note introductive** La procédure est donnée pour les systèmes tournant sur
+Mac/OS ou GNU/Linux, sur lesquels le logiciel est développé. Pour les
+utilisateurs de windows, il faudra faire preuve d'un peu patience !
+
+# Installation de lean en utilisant `elan`
+Pour gérer les versions de lean, le gestionnaire de version ![elan](https://github.com/Kha/elan) est utilisé.
+Pour l'installer, il faut suivre la procédure indiquée sur la page github. Cela
+consiste essentiellement à exécuter la commande :
+
+```sh
+curl https://raw.githubusercontent.com/Kha/elan/master/elan-init.sh -sSf | sh
+```
+
+Il faut ensuite vérifier que la ligne :
+
+```
+source $HOME/.elan/env
+```
+
+est bien présente dans le fichier `$HOME/.bashrc`.
+
+# Clonage du dépot, installation environnement virtuel
+## Branches
+La branche `master` contient les versions stables. Pour la version de développement, il faut se mettre sur la branche `dev/plug-in-dui`.
+
+## Initialisation environnement virtuel
+Après avoir cloné le dépot, la procédure recommandée est de créer un
+environnement virtuel, et d'y installer les dépendances du projet. **Dans le
+dossier du dépot**, le script `envconfig` permet d'automatiser ces opérations :
+
+```sh
+source envconfig
+```
+
+Ce qui crée l'environnement virtuel (si besoin), installe les différentes dépendances de développement du projet, et fournit quelques fonctions bash utilitaires. Pour info, sous certaines versions de MacOs il y a un problème avec les dernière version de Pyside2 ; dans ce cas, le logiciel peut tourner avec Python3.7, Pyside2 = 5.13.2 et Shiboken2 = 5.13.2.
+Il est important de noter, que lors d'une session de développement, il faudra activer
+l'environnement virtuel avec `source envconfig` avant de pouvoir
+exécuter le programme. Dans des IDE comme PyCharm il est possible de spécifier
+un environnement virtuel de configuration, le soin est laissé pour l'instant au
+lecteur de faire ses recherches, mais cette page peut-être complétée au besoin.
+
+### Téléchargement fichiers mathlib
+
+Pour pouvoir utiliser lean, il faut importer une version compilée de la
+mathlib.
+
+Pour cela, il suffit de lancer le script `install_mathlib.sh` disponible dans
+le dossier racine. Celui-ci récupère le numéro de révision de la mathlib
+nécessaire dans le fichier `src/deaduction/leanpkg.toml`, télécharge l'archive
+correspondante, et l'extrait dans `src/deaduction/share/mathlib`.
+
+## Lancer le logiciel
+
+Une fois le logiciel installé, on peut lancer l'interface de deaduction avec `python3 -m dui`, en ayant pris soin d'activer auparavant l'environnement virtuel. Comme fichier d'exercice, on peut choisir le fichier `src/tests/lean_files/courses/exercises_theorie_des_ensembles.lean` ou `src/tests/lean_files/courses/exercises_theorie_des_ensembles.pkl` qui correspond à la version précompilée.
+
+## Pour compléter
+
+* [Environnement de fonctionnement du serveur lean](https://leanprover-community.github.io/toolchain.html)
