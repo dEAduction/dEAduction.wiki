@@ -3,7 +3,7 @@ Mac/OS ou GNU/Linux, sur lesquels le logiciel est développé. Pour les
 utilisateurs de windows, il faudra faire preuve d'un peu de patience !
 
 # Installation de lean en utilisant `elan`
-Pour gérer les versions de lean, le gestionnaire de version ![elan](https://github.com/Kha/elan) est utilisé.
+Pour gérer les versions de lean, le gestionnaire de version [elan](https://github.com/Kha/elan) est utilisé.
 Pour l'installer, il faut suivre la procédure indiquée sur la page github. Cela
 consiste essentiellement à exécuter la commande :
 
