@@ -21,7 +21,8 @@ est bien présente dans le fichier `$HOME/.bashrc`.
 
 # Clonage du dépot, installation environnement virtuel
 ## Branches
-La branche `master` contiendra les versions stables _(ne pas utiliser cette branche pour le moment)_. Pour la version de développement, il faut se mettre sur la branche [`dev/plug-in-dui`](https://github.com/dEAduction/dEAduction/tree/dev/plug-in-dui), qui est actuellement la plus avancée.
+La branche `master` contiendra les versions stables. _(Ne pas utiliser cette branche pour le moment)_ ; à la place, il est recommandé d'utiliser la branche [`dev/stable_latest_version`](https://github.com/dEAduction/dEAduction/tree/dev/stable_latest_version/src/deaduction)
+Pour les téméraires, la version de développement la plus avancée est [`dev/plug-in-dui`](https://github.com/dEAduction/dEAduction/tree/dev/plug-in-dui).
 
 ## Initialisation environnement virtuel
 Après avoir cloné le dépot, la procédure recommandée est de créer un
