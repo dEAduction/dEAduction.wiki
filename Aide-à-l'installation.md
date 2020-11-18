@@ -11,13 +11,7 @@ consiste essentiellement à exécuter la commande :
 curl https://raw.githubusercontent.com/Kha/elan/master/elan-init.sh -sSf | sh
 ```
 
-Il faut ensuite vérifier que la ligne :
-
-```
-source $HOME/.elan/env
-```
-
-est bien présente dans le fichier `$HOME/.bashrc`.
+Il faut ensuite fermer la fenêtre (terminal ou shell) et en recréer une nouvelle (ceci afin que vérifier que la ligne `source $HOME/.elan/env` soit bien présente dans le fichier `$HOME/.bashrc`).
 
 # Clonage du dépot, installation environnement virtuel
 ## Clonage ou copie
@@ -27,22 +21,22 @@ et la décompresser. Cependant, pour pouvoir mettre à jour facilement, il est r
   * Sous Mac, dans un Terminal, taper `git --version`pour vérifier si Git est installé (sinon, il proposera l'installation).
   * Sous Linux, tapez `apt-get install git-all`.
 * Cloner le dépôt :
-Dans un terminal ou une fenêtre Shell, tapez `git clone https://github.com/dEAduction/dEAduction.git`.
+Dans un terminal ou une fenêtre Shell, tapez 
+```
+git clone https://github.com/dEAduction/dEAduction.git
+```
 
 * Basculer sur la branche stable :
-Toujours dans un terminal, placez-vous dans le répertoire dEAduction, et tapez 
+Toujours dans un terminal, placez-vous dans le répertoire dEAduction, et pour basculer sur la branche stable tapez 
 ```
 git checkout dev/stable_latest_version
 ```
-
-## Branches
-La branche `master` contiendra les versions stables. _(Ne pas utiliser cette branche pour le moment)_ ; à la place, il est recommandé d'utiliser la branche [`dev/stable_latest_version`](https://github.com/dEAduction/dEAduction/tree/dev/stable_latest_version)
-Pour les téméraires, la version de développement la plus avancée est [`dev/plug-in-dui`](https://github.com/dEAduction/dEAduction/tree/dev/plug-in-dui).
+(A terme la branche `master` contiendra les versions stables, _(ne pas utiliser cette branche pour le moment)_).
 
 ## Initialisation environnement virtuel
 Après avoir cloné le dépot, la procédure recommandée est de créer un
 environnement virtuel, et d'y installer les dépendances du projet. **Dans le
-dossier du dépot**, le script `envconfig` permet d'automatiser ces opérations :
+dossier du dépot**, le script `envconfig` permet d'automatiser ces opérations, en tapant :
 
 ```sh
 source envconfig
@@ -50,7 +44,7 @@ source envconfig
 
 Ce qui crée l'environnement virtuel (si besoin), installe les différentes dépendances de développement du projet, et fournit quelques fonctions bash utilitaires. Pour info, sous certaines versions de MacOs il y a un problème avec les dernière version de Pyside2 ; dans ce cas, le logiciel peut tourner avec Python3.7, Pyside2 = 5.13.2 et Shiboken2 = 5.13.2.
 Il est important de noter, que lors d'une session de développement, il faudra activer
-l'environnement virtuel avec `source envconfig` avant de pouvoir
+l'environnement virtuel en tapant `source envconfig` dans la fenêtre avant de pouvoir
 exécuter le programme. Dans des IDE comme PyCharm il est possible de spécifier
 un environnement virtuel de configuration, le soin est laissé pour l'instant au
 lecteur de faire ses recherches, mais cette page peut-être complétée au besoin.
@@ -67,7 +61,11 @@ correspondante, et l'extrait dans `src/deaduction/share/mathlib`.
 
 ## Lancer le logiciel
 
-Une fois le logiciel installé, on peut lancer l'interface de deaduction avec `python3 -m dui`, en ayant pris soin d'activer auparavant l'environnement virtuel. Comme fichier d'exercice, on peut choisir le fichier `src/tests/lean_files/courses/exercises_theorie_des_ensembles.lean` ou `src/tests/lean_files/courses/exercises_theorie_des_ensembles.pkl` qui correspond à la version précompilée.
+Une fois le logiciel installé, on peut lancer l'interface de deaduction avec 
+```
+python3 -m dui
+```
+en ayant pris soin d'activer auparavant l'environnement virtuel. Les fichiers d'exercices se trouvent pour le moment dans le répertoire `src/tests/lean_files/courses/`, on peut choisir par exemple exercises_theorie_des_ensembles.pkl` qui correspond à la version précompilée du fichier Lean `exercises_theorie_des_ensembles.lean`.
 
 ## Pour compléter
 
