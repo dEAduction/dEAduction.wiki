@@ -20,6 +20,21 @@ source $HOME/.elan/env
 est bien présente dans le fichier `$HOME/.bashrc`.
 
 # Clonage du dépot, installation environnement virtuel
+## Clonage ou copie
+Vous pouvez simplement [télécharger l'archive zip](https://github.com/dEAduction/dEAduction/archive/dev/stable_latest_version.zip)
+et la décompresser. Cependant, pour pouvoir mettre à jour facilement, il est recommandé de cloner le dépôt :
+* Installer Git :
+  * Sous Mac, dans un Terminal, taper `git --version`pour vérifier si Git est installé (sinon, il proposera l'installation).
+  * Sous Linux, tapez `apt-get install git-all`.
+* Cloner le dépôt :
+Dans un terminal ou une fenêtre Shell, tapez `git clone https://github.com/dEAduction/dEAduction.git`.
+
+* Basculer sur la branche stable :
+Toujours dans un terminal, placez-vous dans le répertoire dEAduction, et tapez 
+```
+git checkout dev/stable_latest_version
+```
+
 ## Branches
 La branche `master` contiendra les versions stables. _(Ne pas utiliser cette branche pour le moment)_ ; à la place, il est recommandé d'utiliser la branche [`dev/stable_latest_version`](https://github.com/dEAduction/dEAduction/tree/dev/stable_latest_version)
 Pour les téméraires, la version de développement la plus avancée est [`dev/plug-in-dui`](https://github.com/dEAduction/dEAduction/tree/dev/plug-in-dui).
