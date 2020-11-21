@@ -65,7 +65,7 @@ Une fois le logiciel installé, on peut lancer l'interface de deaduction avec
 ```
 python3 -m dui
 ```
-en ayant pris soin d'activer auparavant l'environnement virtuel. Les fichiers d'exercices se trouvent pour le moment dans le répertoire `src/tests/lean_files/courses/`, on peut choisir par exemple exercises_theorie_des_ensembles.pkl` qui correspond à la version précompilée du fichier Lean `exercises_theorie_des_ensembles.lean`.
+en ayant pris soin d'activer auparavant l'environnement virtuel, et en se plaçant dans le dossier src/deaduction. Les fichiers d'exercices se trouvent pour le moment dans le répertoire `src/tests/lean_files/courses/`, on peut choisir par exemple exercises_theorie_des_ensembles.pkl` qui correspond à la version précompilée du fichier Lean `exercises_theorie_des_ensembles.lean`.
 
 ## Pour compléter
 
