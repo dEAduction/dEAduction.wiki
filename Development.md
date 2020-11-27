@@ -22,6 +22,8 @@ log.error("Error")
 log.critical("UNBELIEVABLE breaking error")
 ```
 
+_ What follows is outdated _
+
 ## The ProofStatePO class
 
 This class encodes mathematical objects and properties of the goal (context and target). The main features are the following. Let 
