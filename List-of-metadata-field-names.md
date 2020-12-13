@@ -35,3 +35,19 @@ indicates that previous exercises will not be used to prove a given exercise.
 -/
 ```
 Note that fields like OpenQuestion, AvailableLogic, ... may be defined individually in the metadata of each exercise.
+
+# Namespaces, Definitions, Theorems metadata
+The only metadata field is "PrettyName".
+
+# Exercises metadata
+Exercises metadata may use the keywords AvailableLogic, AvalableProof, AvailableMagic, AvailableExercises, AvailableDefintions, AvailableTheorems, AvailableStatements, OpenQuestion. Description is as for Course metadata ; the vaue of the field defined in an exercise metadata overwrites the course default value.
+
+On top, one can use the following keywords:
+```
+PrettyName
+    < As above. >
+Description
+   < Text description of the statement. >
+NegateStatement
+   < "True" or "False" (default value): True indicates that the negation of the statement will be proved. This overwrites the OpenQuestion = True setting. >
+```
