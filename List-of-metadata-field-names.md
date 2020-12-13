@@ -1,0 +1,37 @@
+This page describe the possible field names to provide metadata in Lean files, both for the course and for définitions, theorems and exercises.
+
+# Course metadata
+If course metadata are provided, they must be put before the first namespace or statement. They can be used to provide information on the course (e.g. title, author, etc.), and provide defaults values for statements metadata (e.g. list of available buttons or statements).
+They can include the following (the order is unimportant):
+```
+/- dEAduction
+Title
+    < Course title. This is used by the course selector. >
+Author
+    < author's name >
+Institution
+    < course or author's institution >
+OpenQuestion
+    < True if the exercise is an open question: the user will be asked to choose between proving the statement or its negation >
+AvailableLogic
+    < Set the default list of logic buttons that will be available for proving the exercises. Macro like ALL, NONE may be used. For instance,
+    and or implicate
+will provide the three corresponding buttons, while
+    ALL -negate
+will provide all logic buttons except the "negate" button. The current total (default) list is
+                    ['and', 'or', 'negate', 'implicate', 'iff', 'forall', 'exists'].
+AvailableProof
+    < Default list for Proof buttons. Current list is
+                    ['use_proof_methods', 'new_object', 'apply', 'assumption']
+AvailableMagic
+    < Default list for Magic buttons. Current list is
+                    ['compute']
+AvailableExercises
+    < List of exercises that will be available in the statements list during the proof. Exercises are designed by the last part of their names, following the "exercise" part. For instance, "intersection_inclus_ensemble" refers to declaration "lemma exercise.intersection_inclus_ensemble". Macro can be used, e.g. NONE, UNTIL_NOW. For instance,
+    UNTIL_NOW -intersection_inclus_ensemble
+will exclude exercise "intersection_inclus_ensemble" from the list for all exercises, while
+    NONE
+indicates that previous exercises will not be used to prove a given exercise.
+-/
+```
+Note that fields like OpenQuestion, AvailableLogic, ... may be defined individually in the metadata of each exercise.
