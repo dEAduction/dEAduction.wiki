@@ -12,13 +12,16 @@ Author
 Institution
     < course or author's institution >
 OpenQuestion
-    < True if the exercise is an open question: the user will be asked to choose between proving the statement or its negation >
+    < Set to "True" if the exercise is an open question: the user will be asked 
+      to choose between proving the statement or its negation >
 AvailableLogic
-    < Set the default list of logic buttons that will be available for proving the exercises. Macro like ALL, NONE may be used. For instance,
+    < Set the default list of logic buttons that will be available for proving the exercises.
+      Macro like ALL, NONE may be used. For instance,
     and or implicate
-will provide the three corresponding buttons, while
+      will provide the three corresponding buttons, while
     ALL -negate
-will provide all logic buttons except the "negate" button. The current total (default) list is
+      will provide all logic buttons except the "negate" button.
+      The current total (default) list is
                     ['and', 'or', 'negate', 'implicate', 'iff', 'forall', 'exists'].
 AvailableProof
     < Default list for Proof buttons. Current list is
@@ -27,11 +30,15 @@ AvailableMagic
     < Default list for Magic buttons. Current list is
                     ['compute']
 AvailableExercises
-    < List of exercises that will be available in the statements list during the proof. Exercises are designed by the last part of their names, following the "exercise" part. For instance, "intersection_inclus_ensemble" refers to declaration "lemma exercise.intersection_inclus_ensemble". Macro can be used, e.g. NONE, UNTIL_NOW. For instance,
+    < List of exercises that will be available in the statements list during the proof.
+      Exercises are designed by the last part of their names, following the "exercise" part.
+      For instance, "intersection_inclus_ensemble" refers to declaration
+      "lemma exercise.intersection_inclus_ensemble". Macro can be used, e.g. 
+      NONE, UNTIL_NOW. For instance,
     UNTIL_NOW -intersection_inclus_ensemble
-will exclude exercise "intersection_inclus_ensemble" from the list for all exercises, while
+      will exclude exercise "intersection_inclus_ensemble" from the list for all exercises, while
     NONE
-indicates that previous exercises will not be used to prove a given exercise.
+      indicates that previous exercises will not be used to prove a given exercise.
 -/
 ```
 Note that fields like OpenQuestion, AvailableLogic, ... may be defined individually in the metadata of each exercise.
@@ -49,5 +56,6 @@ PrettyName
 Description
    < Text description of the statement. >
 NegateStatement
-   < "True" or "False" (default value): True indicates that the negation of the statement will be proved. This overwrites the OpenQuestion = True setting. >
+   < "True" or "False" (default value): True indicates that the negation of the statement will be proved.
+      This overwrites the OpenQuestion = True setting. >
 ```
