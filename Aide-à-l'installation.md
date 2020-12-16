@@ -4,7 +4,7 @@ utilisateurs de windows, il faudra faire preuve d'un peu de patience !
 
 # Installation de lean en utilisant `elan`
 Pour gérer les versions de lean, le gestionnaire de version [elan](https://github.com/Kha/elan) est utilisé.
-Pour l'installer, il faut suivre la procédure indiquée sur la page github (alternativement, voir [get started with Lean](https://leanprover-community.github.io/get_started.html#regular-install). Cela
+Pour l'installer, il faut installer [homebrew](https://brew.sh/), puis suivre la procédure indiquée sur la page github (alternativement, voir [get started with Lean](https://leanprover-community.github.io/get_started.html#regular-install). Cela
 consiste essentiellement à exécuter la commande :
 
 ```sh
