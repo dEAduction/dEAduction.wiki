@@ -1,4 +1,4 @@
-A d∃∀duction session starts with the choice of a Lean file that contains the content of a "course". A course is essentially a structured list of Lean lemmas that are tagged as exercises, definitions and theorems. This Lean file is annotated with comments inside docstrings that starts with `/- d∃∀duction`. Statements and their annotations will be parsed by d∃∀duction to retrieve all the pertinent pieces of information.
+A d∃∀duction session starts with the choice of a Lean file that contains the content of a "course". A course is essentially a structured list of Lean lemmas that are tagged as exercises, definitions and theorems. This Lean file is annotated with comments inside docstrings that starts with `/- dEAduction`. Statements and their annotations will be parsed by d∃∀duction to retrieve all the pertinent pieces of information.
 
 
 # Format description
