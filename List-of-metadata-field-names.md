@@ -25,10 +25,10 @@ AvailableLogic
                     ['and', 'or', 'negate', 'implicate', 'iff', 'forall', 'exists'].
 AvailableProof
     < Default list for Proof buttons. Current list is
-                    ['use_proof_methods', 'new_object', 'apply', 'assumption']
+                    ['use_proof_methods', 'new_object', 'apply']
 AvailableMagic
     < Default list for Magic buttons. Current list is
-                    ['compute']
+                    ['compute', 'assumption']
 AvailableExercises
     < List of exercises that will be available in the statements list during the proof.
       Exercises are designed by the last part of their names, following the "exercise" part.
@@ -47,7 +47,7 @@ Note that fields like OpenQuestion, AvailableLogic, ... may be defined individua
 The only metadata field is "PrettyName".
 
 # Exercises metadata
-Exercises metadata may use the keywords AvailableLogic, AvalableProof, AvailableMagic, AvailableExercises, AvailableDefintions, AvailableTheorems, AvailableStatements, OpenQuestion. Description is as for Course metadata ; the vaue of the field defined in an exercise metadata overwrites the course default value.
+Exercises metadata may use the keywords AvailableLogic, AvalableProof, AvailableMagic, AvailableExercises, AvailableDefintions, AvailableTheorems, AvailableStatements, OpenQuestion. Description is as for Course metadata; the value of the field defined in an exercise metadata overwrites the course default value.
 
 On top, one can use the following keywords:
 ```
