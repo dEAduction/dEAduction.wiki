@@ -10,7 +10,7 @@ The following rules are a mixture of rigid rules and good practice. See [this pa
 ```
 namespace set_theory -- Course title
 /- dEAduction
-Section
+PrettyName
     Set Theory
 -/
 namespace unions_and_intersections -- section 1
@@ -19,8 +19,8 @@ namespace unions_and_intersections -- section 1
 
 namespace complements -- section 2
 /- dEAduction
-Section
-    Complementaires
+PrettyName
+    Complémentaires
 -/
 ```
 
@@ -30,19 +30,24 @@ d∃∀duction distinguishes three kinds of statements: **definitions**, **theor
 * **Definitions** are given in the form of an iff statement, and named using the `definition` namespace, i.e. they must be on a line that starts with `lemma definition.`. They can be given a pretty name as for namespace, e.g.:
 ```
 lemma definition.intersection_deux  (A B : set X) (x : X) :  x ∈ A ∩ B ↔ ( x ∈ A ∧ x ∈ B) := 
-iff.rfl
 /- dEAduction
 PrettyName
     Intersection de deux ensembles
 -/
+begin
+    iff.rfl
+end
 ```
+Note that the metadata must be immediately after the `:=`operator, before the `begin / end` section that may contain the proof.
 
 * **Theorems** are any kind of statements which are named using the `theorem` namespace. Theorems may have pretty names. 
 
 * **Exercises** are named using the `exercise` namespace.
 
+The file may contain other LEAN's lemma whose name is not in one of the three namespaces `definition`, `theorem`, `exercise`. They will be ignored by d∃∀duction.
+
 ## Metadata
-* every metadata that is to be recollected by the parser must start with a line equal to `/- dEAduction`, followed by the name of the field alone on its line, followed by one or several lines containing the field content. Lines contaning flied contents are indented. The next unindented line is either a new field name, or a `-/`indicating the end of metadata parsing. A typical example is:
+* every metadata that is to be recollected by the parser must start with a line equal to `/- dEAduction`, followed by the name of the field alone on its line, followed by one or several lines containing the field content. Lines contaning field contents are indented. The next unindented line is either a new field name, or a `-/`indicating the end of metadata parsing. A typical example is:
 ```
 lemma exercise.union_distributive_inter : A ∩ (B ∪ C)  = (A ∩ B) ∪ (A ∩ C) := 
 /- dEAduction
@@ -50,16 +55,14 @@ PrettyName
     Intersection d'une union
 Description
     L'intersection est distributive par rapport à l'union
-Tools->Logic
+AvailableLogic
     $ALL -negate
-Tools->ProofTechniques
+AvailableProof
     $ALL -contradiction
-Tools->Definitions
+AvailableDefinitions
     $UNTIL_NOW -union_quelconque_ensembles -intersection_quelconque_ensembles
-Tools->Theorems
+AvailableTheorems
     double_inclusion
-ExpectedVarsNumber
-    X=3, A=1, B=1
 -/
 ```
 
@@ -72,16 +75,13 @@ ExpectedVarsNumber
   * The conceiver can build its own macros, e.g. in
 ```
 /- dEAduction
-$CLASSICAL_LOGIC
-   cases
+$SET_OPERATIONS
+   union_deux_ensembles intersection_deux_ensembles
 -/
+Then in every other fields, `$SET_OPERATION` may be used as a shortcut for the two statements.
 ```
-  * List of buttons:
-    * Logic:
-`['negate', 'implicate', 'and', 'or', 'iff', 'forall', 'exists']`
-    * ProofTechniques:
-`['contradiction', 'cases', 'contrapose', 'choice']` (*** `choice` is not implemented ***).
+  * List of buttons: see [this page](https://github.com/dEAduction/dEAduction/wiki/List-of-metadata-field-names).
 
 # Caveat
 * The use of keywords (`namespace`, `lemma exercise.`, etc.) inside a docstring might confuse dEAduction parser.
-* The file must not contain any occurence of the `hypo_analysis` nor `targets_analysis`tactics (DEAduction's display of a goal is based on Lean's answer to these tactics).
+* The file must not contain any occurence of the `hypo_analysis` nor `targets_analysis`tactics (d∃∀duction's display of a goal is based on Lean's answer to these tactics).
