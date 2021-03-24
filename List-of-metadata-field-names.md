@@ -44,7 +44,7 @@ AvailableExercises
 Note that fields like OpenQuestion, AvailableLogic, ... may be defined individually in the metadata of each exercise.
 
 # Namespaces, Definitions, Theorems metadata
-The only metadata field is "PrettyName".
+The only metadata field name is "PrettyName", which provides a name that will be used by d∃∀duction. If no PrettyName is provided then d∃∀duction will use the name of the namespace in LEAN, with capitalisation.
 
 # Exercises metadata
 Exercises metadata may use the keywords AvailableLogic, AvalableProof, AvailableMagic, AvailableExercises, AvailableDefintions, AvailableTheorems, AvailableStatements, OpenQuestion. Description is as for Course metadata; the value of the field defined in an exercise metadata overwrites the course default value.
@@ -52,7 +52,7 @@ Exercises metadata may use the keywords AvailableLogic, AvalableProof, Available
 On top, one can use the following keywords:
 ```
 PrettyName
-    < As above. >
+    < Provides a name that will be used by d∃∀duction. If no PrettyName is provided then d∃∀duction will use the name of the namespace in LEAN, with capitalisation. >
 Description
    < Text description of the statement. >
 NegateStatement
