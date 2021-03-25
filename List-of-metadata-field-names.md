@@ -10,10 +10,10 @@ Title
 Author
     < author's name >
 Institution
-    < course or author's institution >
+    < course or author's institution. >
 OpenQuestion
     < Set to "True" if the exercise is an open question: the user will be asked 
-      to choose between proving the statement or its negation >
+      to choose between proving the statement or its negation. >
 AvailableLogic
     < Set the default list of logic buttons that will be available for proving the exercises.
       Macro like ALL, NONE may be used. For instance,
@@ -22,13 +22,13 @@ AvailableLogic
     ALL -negate
       will provide all logic buttons except the "negate" button.
       The current total (default) list is
-                    ['and', 'or', 'negate', 'implicate', 'iff', 'forall', 'exists'].
+                    ['and', 'or', 'negate', 'implicate', 'iff', 'forall', 'exists']. >
 AvailableProof
     < Default list for Proof buttons. Current list is
-                    ['use_proof_methods', 'new_object', 'apply']
+                    ['use_proof_methods', 'new_object', 'apply'] >
 AvailableMagic
     < Default list for Magic buttons. Current list is
-                    ['compute', 'assumption']
+                    ['compute', 'assumption'] >
 AvailableExercises
     < List of exercises that will be available in the statements list during the proof.
       Exercises are designed by the last part of their names, following the "exercise" part.
@@ -38,7 +38,7 @@ AvailableExercises
     UNTIL_NOW -intersection_inclus_ensemble
       will exclude exercise "intersection_inclus_ensemble" from the list for all exercises, while
     NONE
-      indicates that previous exercises will not be used to prove a given exercise.
+      indicates that previous exercises will not be used to prove a given exercise. >
 -/
 ```
 Note that fields like OpenQuestion, AvailableLogic, ... may be defined individually in the metadata of each exercise.
