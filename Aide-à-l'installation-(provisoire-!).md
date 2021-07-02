@@ -6,7 +6,7 @@ utilisateurs de windows, il faudra faire preuve d'un peu de patience !
 
 /bin/bash -c "$(curl -L https://raw.githubusercontent.com/dEAduction/dEAduction/master/deaduction_install.sh)"
 
-Ce script procède pas à pas et demande confirmation à chaque étape. **Il n'a pas été testé**
+Ce script procède pas à pas et demande confirmation à chaque étape. **Il n'a pas été testé**.
 
 # Clonage du dépot, installation environnement virtuel
 ## Clonage ou copie
