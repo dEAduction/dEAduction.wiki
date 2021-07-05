@@ -16,6 +16,8 @@ Deaduction utilise la bibliothèque gmp (via l'assistant de preuve Lean). Le scr
 
 
 
+Le reste de cette page décrit l'installation pas à pas, au cas où vous ne souhaitez pas utiliser le script d'installation.
+
 # Clonage du dépot, installation environnement virtuel
 ## Clonage ou copie
 Vous pouvez simplement [télécharger l'archive zip](https://github.com/dEAduction/dEAduction/archive/dev/stable_latest_version.zip)
