@@ -2,9 +2,11 @@
 Mac/OS ou GNU/Linux, sur lesquels le logiciel est développé. Pour les
 utilisateurs de windows, il faudra faire preuve d'un peu de patience !
 
-:warning: Un script d'aide à l'installation est disponible ([voir le contenu](https://github.com/dEAduction/dEAduction/blob/master/deaduction_install.sh)). Pour l'exécuter, ouvrir un Terminal et taper
+# Script d'installation
 
-/bin/bash -c "$(curl -L https://raw.githubusercontent.com/dEAduction/dEAduction/master/deaduction_install.sh)"
+Un script d'aide à l'installation est disponible ([voir le contenu](https://github.com/dEAduction/dEAduction/blob/master/deaduction_install.sh)). Pour l'exécuter, ouvrir un Terminal et taper
+
+`/bin/bash -c "$(curl -L https://raw.githubusercontent.com/dEAduction/dEAduction/master/deaduction_install.sh)"`
 
 Ce script procède pas à pas et demande confirmation à chaque étape. ** Il installe deaduction dans le répertoire courant**, et crée le fichier `deaduction_launcher.sh`qui peut être déplacé vers n'importe quel dossier, et qui permet de lancer deaduction (sur Mac, "ouvrir avec..." -> Terminal).
 
