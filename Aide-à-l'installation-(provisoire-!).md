@@ -6,7 +6,15 @@ utilisateurs de windows, il faudra faire preuve d'un peu de patience !
 
 /bin/bash -c "$(curl -L https://raw.githubusercontent.com/dEAduction/dEAduction/master/deaduction_install.sh)"
 
-Ce script procède pas à pas et demande confirmation à chaque étape. **Il n'a pas été testé**.
+Ce script procède pas à pas et demande confirmation à chaque étape. ** Il installe deaduction dans le répertoire courant**, et crée le fichier `deaduction_launcher.sh`qui peut être déplacé vers n'importe quel dossier, et qui permet de lancer deaduction (sur Mac, "ouvrir avec..." -> Terminal).
+
+Deaduction utilise la bibliothèque gmp (via l'assistant de preuve Lean). Le script ne prend pas en charge l'installation de gmp, il se contente de signaler si gmp est manquant (et dans ce cas il s'arrête). Pour installer gmp :
+
+* Commencer par installer Homebrew, en suivant les instructions ici (copier la formule dans un terminal, et patienter...) [https://brew.sh/](https://brew.sh/)
+* puis, dans un terminal, taper `brew install gmp`.
+
+
+
 
 # Clonage du dépot, installation environnement virtuel
 ## Clonage ou copie
