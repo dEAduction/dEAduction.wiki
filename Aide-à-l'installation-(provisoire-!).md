@@ -4,7 +4,7 @@ utilisateurs de windows, il faudra faire preuve d'un peu de patience !
 
 # Script d'installation
 
-Un script d'aide à l'installation est disponible ([voir le contenu](https://github.com/dEAduction/dEAduction/blob/master/deaduction_install.sh)). Pour l'exécuter, ouvrir un Terminal et taper
+Un script d'aide à l'installation est disponible ([voir le contenu](https://github.com/dEAduction/dEAduction/blob/master/deaduction_install.sh)). Pour l'exécuter, ouvrir un Terminal et y coller l'instruction suivante :
 
 `/bin/bash -c "$(curl -L https://raw.githubusercontent.com/dEAduction/dEAduction/master/deaduction_install.sh)"`
 
