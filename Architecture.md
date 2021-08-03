@@ -9,5 +9,3 @@
 * `action` translates the user's action on the user interface into Lean code.
 
 * `coursedata` reads a Lean file and extracts a list of definitions, theorems and exercises from it.
-
-* `pre_processing` convert a Lean file into a `.pkl` file that contains a version of each statement in terms of MathObjects, so that deaduction can print statements without calling to the Lean server.
