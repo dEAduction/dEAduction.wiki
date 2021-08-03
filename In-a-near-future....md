@@ -7,7 +7,7 @@ git checkout develop
 ```
 
 # Under development
-Next version will nclude the following features:
+Next version will include the following features:
 * A proof outline window
 * A menu, with access to settings
 * The geometry of the exercise window is saved and restored at the next session
