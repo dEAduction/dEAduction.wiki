@@ -6,10 +6,13 @@ git pull
 git checkout develop
 ```
 
-# Under development
-Next version will include the following features:
+# New features in beta version
 * A proof outline window
 * A menu, with access to settings
 * The geometry of the exercise window is saved and restored at the next session
 * File extension is now '.lean', instead of '.pkl'
 * several bugs corrected in the exercise chooser window
+
+# Under development
+Next version will include the following features:
+* Use of implicit definitions (button "AND" will work on an expression like `x∈A∩B`, and the property `f is injective`will be recognize as a universal implication by buttons "FOR ALL" and "IMPLIES").
