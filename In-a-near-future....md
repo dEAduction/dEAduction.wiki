@@ -5,6 +5,8 @@ To access the latest (unstable!) version, open a Terminal, go to the deaduction 
 git pull
 git checkout develop
 ```
+Beware that the names of the course files may have changed: use "Browse files for courses" to find the new files.
+
 
 # New features in beta version
 * A proof outline window
