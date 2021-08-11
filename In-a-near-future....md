@@ -10,7 +10,7 @@ git checkout develop
 * A proof outline window
 * A menu, with access to settings
 * The geometry of the exercise window is saved and restored at the next session
-* File extension is now '.lean', instead of '.pkl'
+* File extension is now '.lean', instead of '.pkl' (the information that was previously stored in the `.pkl`files is now computed live).
 * several bugs corrected in the exercise chooser window
 
 # Under development
