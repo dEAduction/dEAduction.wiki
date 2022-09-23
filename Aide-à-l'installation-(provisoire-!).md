@@ -1,6 +1,9 @@
 :warning: **Note introductive** La procédure est donnée pour les systèmes tournant sur
-Mac/OS ou GNU/Linux, sur lesquels le logiciel est développé. Pour les
-utilisateurs de windows, il faudra faire preuve d'un peu de patience !
+Mac/OS ou GNU/Linux, sur lesquels le logiciel est développé.
+
+:new: Le logiciel est disponible est maintenant disponible "tout-en-un", voir 
+[ici](https://perso.imj-prg.fr/frederic-leroux/telecharger-d%e2%88%83%e2%88%80duction/).
+ 
 
 # Script d'installation
 
