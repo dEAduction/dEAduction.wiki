@@ -82,7 +82,9 @@ Then in every other fields, `$SET_OPERATION` may be used as a shortcut for the t
 ```
   * List of buttons: see [this page](https://github.com/dEAduction/dEAduction/wiki/List-of-metadata-field-names).
 
-* Display definitions. Say you want to define two new notions (which are not already implemented in Deaduction exercises files), evenness and divisibility. In the Lean file your definition looks like
+## Display definitions
+
+Say you want to define two new notions (which are not already implemented in Deaduction exercises files), evenness and divisibility. In the Lean file your definition looks like
 ```
 def even (a: ℤ) := ∃ b, a = 2*b 
 
