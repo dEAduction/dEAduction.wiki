@@ -82,6 +82,30 @@ Then in every other fields, `$SET_OPERATION` may be used as a shortcut for the t
 ```
   * List of buttons: see [this page](https://github.com/dEAduction/dEAduction/wiki/List-of-metadata-field-names).
 
+* Display definitions. Say you want to define two new notions (which are not already implemented in Deaduction exercises files), evenness and divisibility. In the Lean file your definition looks like
+```
+def even (a: ℤ) := ∃ b, a = 2*b 
+
+def divise (a b:ℤ) := ∃ c, b = a * c
+```
+The property `even a` will be displayed by Deaduction as `a even` (or, in text mode, `a is even`).
+But `divise a b` will be displayed as `b divise` which is meaninigless. This can be fixed in the Lean source file, by adding the following metadata:
+
+/- dEAduction
+Display
+    divise --> (0, " | ", 1)
+-/
+
+Integers refer to the function's arguments; negative integers stast from the end, as in Python, which is useful when the function has lots of uninteresting arguments. For instance the composition of function takes 5 arguments : the three involved sets, and the two functions. Thus the rule could be
+
+/- dEAduction
+Display
+    composition -->  (-2, "∘", -1)
+-/
+
+`\text_is` can be used as a macro  which is replaced by "is" in text mode and hidden in norma mode, thus we can get `a is even`  or `a even`.
+
+
 # Caveat
 * The use of keywords (`namespace`, `lemma exercise.`, etc.) inside a docstring might confuse dEAduction parser.
 * The file must not contain any occurence of the `hypo_analysis` nor `targets_analysis`tactics (d∃∀duction's display of a goal is based on Lean's answer to these tactics).
