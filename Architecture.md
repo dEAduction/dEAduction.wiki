@@ -18,3 +18,4 @@ The file config.toml in src/share contains the factory settings. For instance th
 
 indicates that the functionality level will be set to beginner when the user start using Deaduction.
 If the user changes this in the setting menu, then his choice will be savec in another config.toml` file, which is saved in $HOME/.deaduction . The values indicated in this second file overrides the factory settings.
+
