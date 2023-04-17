@@ -93,17 +93,21 @@ def divise (a b:ℤ) := ∃ c, b = a * c
 The property `even a` will be displayed by Deaduction as `a even` (or, in text mode, `a is even`).
 But `divise a b` will be displayed as `b divise` which is meaninigless. This can be fixed in the Lean source file, by adding the following metadata:
 
+```
 /- dEAduction
 Display
     divise --> (0, " | ", 1)
 -/
+```
 
 Integers refer to the function's arguments; negative integers stast from the end, as in Python, which is useful when the function has lots of uninteresting arguments. For instance the composition of function takes 5 arguments : the three involved sets, and the two functions. Thus the rule could be
 
+```
 /- dEAduction
 Display
     composition -->  (-2, "∘", -1)
 -/
+```
 
 `\text_is` can be used as a macro  which is replaced by "is" in text mode and hidden in norma mode, thus we can get `a is even`  or `a even`.
 
