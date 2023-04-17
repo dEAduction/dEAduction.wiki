@@ -96,7 +96,7 @@ But `divise a b` will be displayed as `b divise` which is meaninigless. This can
 ```
 /- dEAduction
 Display
-    divise --> (0, " | ", 1)
+    divise --> (-2, " | ", -1)
 -/
 ```
 
