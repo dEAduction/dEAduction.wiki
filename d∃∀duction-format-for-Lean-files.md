@@ -97,7 +97,7 @@ The settings can also be set in each Lean file, or even in each exercise of a Le
         logic.button_use_or_prove_mode --> "display_switch"
     -/
 
-Mind the differences with the toml format: you have to indicate the section name ('logic'), and the '=' sign is replaced by '-->'. The settings are modified accordingly when the exercise is loaded, and the previous settings are restored before the next exercise.
+Mind the differences with the toml format: you have to indicate the section name ('logic'), and the '=' sign is replaced by '-->'. The settings are modified accordingly when the exercise is loaded, and the previous settings are restored before the next exercise. Thus the result of the example's setting would be to display a switcher above the action buttons that forces user to specify if they want to use or prove, say, a universal property before pushing the ∀ button.
 
 
 ## Display definitions
