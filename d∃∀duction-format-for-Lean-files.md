@@ -82,6 +82,24 @@ Then in every other fields, `$SET_OPERATION` may be used as a shortcut for the t
 ```
   * List of buttons: see [this page](https://github.com/dEAduction/dEAduction/wiki/List-of-metadata-field-names).
 
+## Settings
+Deaduction comes with a config.toml file which can be found in [src/deaduction/share](https://github.com/dEAduction/dEAduction/blob/master/src/deaduction/share/). This files sets the 'factory' settings. Most settings can be modified by the user in the settings menu, and then the user settings are stored in ~/.deaduction/config.toml. 
+
+    [logic]
+    # "display_unified", "display_both", "display_switch"
+    button_use_or_prove_mode = "display_unified"
+
+
+The settings can also be set in each Lean file, or even in each exercise of a Lean file, by using the metadata keyword 'Settings', e.g.: 
+
+    /- dEAduction
+    Settings
+        logic.button_use_or_prove_mode --> "display_unified"
+    -/
+
+Mind the differences with the toml format: you have to indicate the section name ('logic'), and the '=' sign is replaced by '-->'. The settings are modified accordingly when the exercise is loaded, and the previous settings are restored before the next exercise.
+
+
 ## Display definitions
 
 Say you want to define two new notions (which are not already implemented in Deaduction exercises files), evenness and divisibility. In the Lean file your definition looks like
