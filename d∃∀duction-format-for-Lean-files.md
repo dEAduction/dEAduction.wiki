@@ -83,7 +83,7 @@ Then in every other fields, `$SET_OPERATION` may be used as a shortcut for the t
   * List of buttons: see [this page](https://github.com/dEAduction/dEAduction/wiki/List-of-metadata-field-names).
 
 ## Settings
-Deaduction comes with a config.toml file which can be found in [src/deaduction/share](https://github.com/dEAduction/dEAduction/blob/master/src/deaduction/share/). This files sets the 'factory' settings. Most settings can be modified by the user in the settings menu, and then the user settings are stored in ~/.deaduction/config.toml. 
+Deaduction comes with a config.toml file which can be found in [src/deaduction/share](https://github.com/dEAduction/dEAduction/blob/master/src/deaduction/share/). This file sets the 'factory' settings. Most settings can be modified by the user in the settings menu, and then the user settings are stored in ~/.deaduction/config.toml. 
 
     [logic]
     # "display_unified", "display_both", "display_switch"
