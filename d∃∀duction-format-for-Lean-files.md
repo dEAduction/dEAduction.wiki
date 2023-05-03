@@ -118,7 +118,7 @@ Display
 -/
 ```
 
-Integers refer to the function's arguments; negative integers stast from the end, as in Python, which is useful when the function has lots of uninteresting arguments. For instance the composition of function takes 5 arguments : the three involved sets, and the two functions. Thus the rule could be
+Integers refer to the function's arguments; negative integers start from the end, as in Python, which is useful when the function has lots of uninteresting arguments. For instance the composition of function takes 5 arguments : the three involved sets, and the two functions. Thus the rule could be
 
 ```
 /- dEAduction
@@ -127,9 +127,8 @@ Display
 -/
 ```
 
-`\text_is` can be used as a macro  which is replaced by "is" in text mode and hidden in norma mode, thus we can get `a is even`  or `a even`.
+`\text_is` can be used as a macro  which is replaced by "is" in text mode and hidden in normal mode, thus we can get `a is even` or `a even`.
 
 
 # Caveat
 * The use of keywords (`namespace`, `lemma exercise.`, etc.) inside a docstring might confuse dEAduction parser.
-* The file must not contain any occurence of the `hypo_analysis` nor `targets_analysis`tactics (d∃∀duction's display of a goal is based on Lean's answer to these tactics).
