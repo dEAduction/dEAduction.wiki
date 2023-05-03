@@ -39,6 +39,10 @@ AvailableExercises
       will exclude exercise "intersection_inclus_ensemble" from the list for all exercises, while
     NONE
       indicates that previous exercises will not be used to prove a given exercise. >
+Settings
+    < setting field name, as in config.tom file > --> "string" / integer / true / false
+Display
+    < name of a Lean constant > --> < format >
 -/
 ```
 Note that fields like OpenQuestion, AvailableLogic, ... may be defined individually in the metadata of each exercise.
