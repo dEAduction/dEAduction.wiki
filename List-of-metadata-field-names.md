@@ -22,13 +22,13 @@ AvailableLogic
     ALL -negate
       will provide all logic buttons except the "negate" button.
       The current total (default) list is
-                    ['and', 'or', 'negate', 'implicate', 'iff', 'forall', 'exists']. >
+                    ['forall', 'exists', 'implies''and', 'or', 'negate', 'iff', 'equal', 'map']. >
 AvailableProof
     < Default list for Proof buttons. Current list is
-                    ['use_proof_methods', 'new_object', 'apply'] >
+                    ['use_proof_methods', 'new_object'] >
 AvailableMagic
     < Default list for Magic buttons. Current list is
-                    ['compute', 'assumption'] >
+                    ['assumption'] >
 AvailableExercises
     < List of exercises that will be available in the statements list during the proof.
       Exercises are designed by the last part of their names, following the "exercise" part.
