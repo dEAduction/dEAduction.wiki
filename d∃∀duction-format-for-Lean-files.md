@@ -67,9 +67,9 @@ AvailableTheorems
 ```
 
 * For every exercise, the conceiver of the course may specify a list of available logic buttons, proofs buttons, (magic buttons: not implemented yet), and statements that will appear in the corresponding windows. For this the following macros are available:
-  * `$ALL `means all buttons (fields `Tools->Logic`, `Tools->ProofTechniques`, `Tools->Magic`). For instance for the `Tools->ProofTechniques` field, a field content `$ALL -contradiction` will result in all boutons but the `0=1` contradiction button to be displayed for the corresponding exercise.
+  * `$ALL `means all buttons (fields `AvailableLogic`, `AvailableProofs`, `AvailableMagic`). For instance for field `AvailableLogic`, the field content `$ALL -and -or` will result in all boutons but the and /or buttons to be displayed for the corresponding exercise.
 
-  * `$UNTIL_NOW `means all statements prior to the exercise (fields `Tools->Definitions`, `Tools->Theorems`, `Tools->Exercises`, `Tools->Statements`). For instance for definitions, a field content `Tools->Definitions
+  * `$UNTIL_NOW `means all statements prior to the exercise (fields `AvailableDefinitions`, `AvailableTheorems`, `AvailableExercises`, `AvailableStatements`). For instance for definitions, i.e. the field `AvailableDefinitions the content
     $UNTIL_NOW -union_quelconque_ensembles -intersection_quelconque_ensembles` would indicate that all definitions prior to the exercise will be displayed, but the one which have been declared as `lemma definition.union_quelconque_ensembles`and `lemma definition.intersection_quelconque_ensembles`.
 
   * The conceiver can build its own macros, e.g. in
