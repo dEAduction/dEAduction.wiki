@@ -98,7 +98,7 @@ The settings can also be set in each Lean file, or even in each exercise of a Le
         functionality.allow_induction --> false
     -/
 
-Mind the differences with the toml format: you have to indicate the section name ('logic'), and the '=' sign is replaced by '-->'. The settings are modified accordingly when the exercise is loaded, and the previous settings are restored before the next exercise. Values which are strings must be typed as double-quoted strings, e.g. --> "beginner".
+Mind the differences with the toml format: you have to indicate the section name ('logic'), and the '=' sign is replaced by '-->'. The settings are modified accordingly when the exercise is loaded, and the previous settings are restored before the next exercise. Values which are strings must be typed as double-quoted strings, e.g. --> "beginner". For the moment not all settings may be indicated in this way.
 
 
 ## Display definitions
