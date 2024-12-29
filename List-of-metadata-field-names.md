@@ -13,7 +13,7 @@ Institution
     < course or author's institution. >
 OpenQuestion
     < Set to "True" if the exercise is an open question: the user will be asked 
-      to choose between proving the statement or its negation. >
+      to choose between proving the statement or its negation. Default is False.>
 AvailableLogic
     < Set the default list of logic buttons that will be available for proving the exercises.
       Macro like ALL, NONE may be used. For instance,
@@ -41,8 +41,14 @@ AvailableExercises
       indicates that previous exercises will not be used to prove a given exercise. >
 Settings
     < setting field name, as in config.tom file > --> "string" / integer / true / false
+  e. g. 
+    functionality.calculator_available --> false
+    others.Lean_request_method --> "normal"
 Display
     < name of a Lean constant > --> < format >
+  e. g. 
+    prime --> (-1, " est premier")
+    puissancede2 --> (-1, " est une puissance de 2")
 -/
 ```
 Note that fields like OpenQuestion, AvailableLogic, ... may be defined individually in the metadata of each exercise.
